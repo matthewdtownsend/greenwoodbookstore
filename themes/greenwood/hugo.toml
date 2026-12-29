@@ -1,5 +1,3 @@
-languageCode = 'en-US'
-
 [module]
   [module.hugoVersion]
     extended = false
