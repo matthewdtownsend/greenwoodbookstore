@@ -1,0 +1,27 @@
+baseURL = 'https://example.org/'
+languageCode = 'en-us'
+title = 'Greenwood Books - Rochester, N.Y.'
+theme = 'greenwood'
+
+[menus]
+  [[menus.main]]
+    name = 'Home'
+    pageRef = '/'
+    weight = 10
+  [[menus.main]]
+    name = 'Our Collection'
+    pageRef = 'our-collection'
+    weight = 20
+  [[menus.main]]
+    name = 'Our Services'
+    pageRef = 'our-services'
+    weight = 30
+  [[menus.main]]
+    name = 'Location'
+    pageRef = 'location'
+    weight = 31
+  [[menus.main]]
+    name = 'News'
+    pageRef = 'news'
+    weight = 32
+

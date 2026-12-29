@@ -1,0 +1,26 @@
+<div class="container-fluid">
+  <div class="row">
+    <div class="col-sm-4">&nbsp;</div>
+    <div class="col-sm-4">
+{{ with resources.Get "img/gwb.png" }}
+      <img class="img-responsive" src="{{ .RelPermalink }}">
+{{ end }}
+    </div>  
+    <div class="col-sm-4">&nbsp;</div>
+  </div>
+</div>
+<div class="container">
+  <nav class="navbar navbar-default" role="navigation">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar" aria-expanded="false">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+    </div>
+ <div class="collapse navbar-collapse" id="navbar">
+{{ partial "menu.html" (dict "menuID" "main" "page" .) }}
+</div>
+  </nav>
+</div>

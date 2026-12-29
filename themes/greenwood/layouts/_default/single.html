@@ -1,0 +1,18 @@
+{{ define "main" }}
+<div class="container">
+<div class="row">
+   <div class="col-md-2">&nbsp;</div>
+  <div class="col-md-8 content">
+  <h1>{{ .Title }}</h1>
+  {{ if eq .Type "news" }}
+  {{ $dateMachine := .Date | time.Format "2006-01-02T15:04:05-07:00" }}
+  {{ $dateHuman := .Date | time.Format ":date_long" }}
+  <p class="meta">{{ $dateHuman }}</p>
+  {{ end }}
+  {{ .Content }}
+  {{ partial "terms.html" (dict "taxonomy" "tags" "page" .) }}
+</div>
+<div class="col-md-2">&nbsp;</div>
+</div>
+</div>
+{{ end }}
