@@ -28,3 +28,8 @@ theme = 'greenwood'
 [caches]
   [caches.images]
     dir = ':cacheDir/images'
+
+[security]
+  allowContent = [ '! ^text/org$']
+  enableInlineShortcodes = true
+
