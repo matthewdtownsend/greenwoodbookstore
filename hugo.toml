@@ -1,4 +1,4 @@
-baseURL = 'https://example.org/'
+#baseURL = 'https:///'
 languageCode = 'en-us'
 title = 'Greenwood Books - Rochester, N.Y.'
 theme = 'greenwood'
@@ -25,3 +25,6 @@ theme = 'greenwood'
     pageRef = 'news'
     weight = 32
 
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
