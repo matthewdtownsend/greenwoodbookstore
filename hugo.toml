@@ -1,5 +1,4 @@
 #baseURL = 'https:///'
-languageCode = 'en-us'
 title = 'Greenwood Books - Rochester, N.Y.'
 theme = 'greenwood'
 
