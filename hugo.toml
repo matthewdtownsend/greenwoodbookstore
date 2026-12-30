@@ -1,4 +1,4 @@
-#baseURL = 'https:///'
+baseURL = 'https://greenwoodbookstore.com/'
 title = 'Greenwood Books - Rochester, N.Y.'
 theme = 'greenwood'
 
