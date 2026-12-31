@@ -1,1 +1,0 @@
-(()=>{$(document).ready(function(){var e=$("div.section-2 p:first").contents().filter(function(){return this.nodeType==3}).first(),t=e.text().trim(),i=t.slice(0,1);e.length&&(e[0].nodeValue=t.slice(i.length),e.before('<div class="dropcap-g">'+i+"</div>"))});})();
