@@ -1,18 +1,18 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
+
 backend:
-  name: git-gateway
-  branch: main # Branch to update (optional; defaults to master)
-media_folder: static/img
-public_folder: /img
+  name: github
+  repo: matthewdtownsend/greenwoodbookstore
+
+media_folder: /public/media
+public_folder: /media
+
 collections:
-  - name: 'news'
-    label: 'News'
-    folder: 'content/news'
-    create: true
-    slug: '{{slug}}'
-    editor:
-      preview: false
+  - name: news
+    label: News
+    label_singular: News
+    folder: /content/news
     fields:
-      - { label: 'Title', name: 'title', widget: 'string' }
-      - { label: 'Publish Date', name: 'date', widget: 'datetime' }
-      - { label: 'Description', name: 'description', widget: 'string' }
-      - { label: 'Body', name: 'body', widget: 'markdown' }
+      - { label: Title, name: title, widget: string }
+      - { label: Date, name: date, widget: datetime, type: date }
+      - { label: Body, name: body, widget: richtext }
